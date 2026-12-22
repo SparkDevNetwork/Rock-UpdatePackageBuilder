@@ -90,6 +90,9 @@
         <bindingRedirect oldVersion="0.0.0.0-8.15.0.0" newVersion="8.15.0.0" />
       </dependentAssembly>
 
+      <!-- Remove the misspelled Microsoft.Extensions.FileProviders.Abstraction binding redirect -->
+      <dependentAssembly xdt:Transform="RemoveAll" xdt:Locator="Condition(./_defaultNamespace:assemblyIdentity/@name='Microsoft.Extensions.FileProviders.Abstraction')" />
+
     </assemblyBinding>
   </runtime>
 </configuration>
